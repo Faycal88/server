@@ -8,7 +8,7 @@ const bodyParser = require("body-parser");
 const fs = require("fs"); */
 require("dotenv").config();
 
-app.use(cors({ origin: 'https://shimmering-unicorn-81dd37.netlify.app' }))
+app.use(cors({ origin: 'https://l-eternelle-des-plantes-453970.dev.ratiooo.com' }))
 
 mongoose
   .connect(process.env.DATABASE_URL, {
